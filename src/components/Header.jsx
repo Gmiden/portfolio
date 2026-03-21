@@ -7,7 +7,7 @@ export default function Header({ t, language, onLanguageChange }) {
         <header className="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/85 backdrop-blur">
             <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-5">
                 <div>
-                    <h1 className="text-xl font-bold tracking-tight">Belgacem Gmiden</h1>
+                    <h1 className="text-xl font-bold tracking-tight">{t.hero.fullName}</h1>
                     <p className="text-sm text-slate-400">{t.hero.role}</p>
                 </div>
 

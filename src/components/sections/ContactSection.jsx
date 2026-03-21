@@ -15,7 +15,7 @@ export default function ContactSection({ t }) {
                         {t.contact.github}
                     </a>
                     <a
-                        href="https://www.linkedin.com/"
+                        href="https://www.linkedin.com/in/belgacem-gmiden/"
                         target="_blank"
                         rel="noreferrer"
                         className="rounded-2xl border border-slate-700 bg-slate-900 px-5 py-4 text-sm font-medium text-white hover:bg-slate-800"
@@ -23,7 +23,7 @@ export default function ContactSection({ t }) {
                         {t.contact.linkedin}
                     </a>
                     <a
-                        href="mailto:your-email@example.com"
+                        href="mailto:gmiden.belgacem@gmail.com"
                         className="rounded-2xl bg-white px-5 py-4 text-sm font-medium text-slate-950 hover:opacity-90"
                     >
                         {t.contact.email}

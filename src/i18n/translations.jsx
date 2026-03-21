@@ -11,14 +11,15 @@ export const translations = {
             contact: 'Contact',
         },
         hero: {
+            fullName: 'Belgacem GMIDENE',
             availability: 'Available for backend / full-stack opportunities',
             title: 'Building robust backend systems and modern web applications.',
             description:
                 'I’m a full-stack developer with 10+ years of experience working with Java, Spring Boot, Angular, APIs, databases, and enterprise applications.',
             viewProjects: 'View Projects',
             contactMe: 'Contact Me',
-            role: 'Full-stack Java / Angular Developer',
-            stack: 'Java / Spring Boot / Angular',
+            role: 'Full-stack  Developer',
+            stack: 'Java / Spring framework / Angular / React',
             years: 'Years experience',
             fullstack: 'Java & Angular',
             backend: 'APIs & business logic',
@@ -73,7 +74,7 @@ export const translations = {
             languagesTitle: 'Languages',
             hobbiesTitle: 'Hobbies',
             hobbiesDescription:
-                'Outside development, I enjoy strategy games like chess and creative storytelling through anime.',
+                'Outside development, I enjoy strategy games like chess and reading manga or watching anime.',
         },
         contact: {
             title: 'Contact',
@@ -82,7 +83,7 @@ export const translations = {
             github: 'GitHub',
             linkedin: 'LinkedIn',
             email: 'Email Me',
-            note: 'Replace the LinkedIn URL, email, and photo with your own details.',
+            note: 'Feel free to contact me anytime.',
         },
     },
 
@@ -98,14 +99,15 @@ export const translations = {
             contact: 'Contact',
         },
         hero: {
+            fullName: 'GMIDENE Belgacem',
             availability: 'Disponible pour des opportunités backend / full-stack',
             title: 'Concevoir des systèmes backend robustes et des applications web modernes.',
             description:
                 'Je suis développeur full-stack avec plus de 10 ans d’expérience sur Java, Spring Boot, Angular, les API, les bases de données et les applications d’entreprise.',
             viewProjects: 'Voir les projets',
             contactMe: 'Me contacter',
-            role: 'Développeur Full-stack Java / Angular',
-            stack: 'Java / Spring Boot / Angular',
+            role: 'Développeur Full-stack ',
+            stack: 'Java / Spring framework / Angular / React',
             years: 'Années d’expérience',
             fullstack: 'Java & Angular',
             backend: 'APIs & logique métier',
@@ -186,14 +188,15 @@ export const translations = {
             contact: 'التواصل',
         },
         hero: {
+            fullName: 'GMIDENE Belgacem',
             availability: 'متاح لفرص backend و full-stack',
             title: 'بناء أنظمة backend قوية وتطبيقات ويب حديثة.',
             description:
                 'أنا مطور full-stack بخبرة تزيد عن 10 سنوات في Java وSpring Boot وAngular وواجهات API وقواعد البيانات وتطبيقات المؤسسات.',
             viewProjects: 'عرض المشاريع',
             contactMe: 'تواصل معي',
-            role: 'مطوّر Java / Angular Full-stack',
-            stack: 'Java / Spring Boot / Angular',
+            role: 'مطوّر Full-stack',
+            stack: 'Java / Spring framework / Angular / React',
             years: 'سنوات الخبرة',
             fullstack: 'Java و Angular',
             backend: 'واجهات API ومنطق الأعمال',
