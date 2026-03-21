@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Oracle Certified Professional Java SE",
+    "issuer": "Oracle",
+    "date": "Planned",
+    "status": "planned",
+    "credentialUrl": "#",
+    "tech": ["Java"]
+  },
+  {
+    "title": "Spring Professional",
+    "issuer": "VMware / Broadcom",
+    "date": "In progress",
+    "status": "inProgress",
+    "credentialUrl": "#",
+    "tech": ["Java", "Spring Boot"]
+  },
+  {
+    "title": "Docker Foundations",
+    "issuer": "Docker",
+    "date": "2025",
+    "status": "completed",
+    "credentialUrl": "#",
+    "tech": ["Docker"]
+  }
+]

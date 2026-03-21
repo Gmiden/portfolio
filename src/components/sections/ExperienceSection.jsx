@@ -1,15 +1,18 @@
-import Section from '../Section'
+import SectionBlock from '../layout/SectionBlock'
+import SectionHeading from '../layout/SectionHeading'
+import Card from '../ui/Card'
+import MetaBadges from '../ui/MetaBadges'
+import TechStackList from '../ui/TechStackList'
 import { experiences } from '../../data/portfolioData'
 
 export default function ExperienceSection({ t }) {
     return (
-        <Section id="experience" title={t.experience.title} description={t.experience.description}>
-            <div className="grid gap-6">
+        <SectionBlock id="experience">
+            <SectionHeading title={t.experience.title} description={t.experience.description} />
+
+            <div className="mt-8 grid gap-6">
                 {experiences.map((experience) => (
-                    <article
-                        key={experience.client + experience.period}
-                        className="rounded-[2rem] border border-slate-800 bg-slate-900 p-6 md:p-8 shadow-xl"
-                    >
+                    <Card key={experience.client + experience.period} className="p-6 md:p-8">
                         <div className="grid gap-6 md:grid-cols-[120px_1fr] md:items-start">
                             <div className="flex h-24 w-24 items-center justify-center overflow-hidden rounded-2xl border border-slate-800 bg-slate-800 text-xs text-slate-400">
                                 <img
@@ -30,33 +33,21 @@ export default function ExperienceSection({ t }) {
                                         <p className="mt-1 text-sm text-slate-400">{experience.role}</p>
                                     </div>
 
-                                    <div className="flex flex-wrap gap-2 text-xs">
-                    <span className="rounded-full border border-slate-700 bg-slate-800 px-3 py-1 text-slate-300">
-                      {t.experience.period}: {experience.period}
-                    </span>
-                                        <span className="rounded-full border border-slate-700 bg-slate-800 px-3 py-1 text-slate-300">
-                      {t.experience.type}: {experience.type}
-                    </span>
-                                        <span className="rounded-full border border-slate-700 bg-slate-800 px-3 py-1 text-slate-300">
-                      {t.experience.users}: {experience.users}
-                    </span>
-                                        <span className="rounded-full border border-slate-700 bg-slate-800 px-3 py-1 text-slate-300">
-                      {t.experience.domain}: {experience.domain}
-                    </span>
-                                    </div>
+                                    <MetaBadges
+                                        items={[
+                                            `${t.experience.period}: ${experience.period}`,
+                                            `${t.experience.type}: ${experience.type}`,
+                                            `${t.experience.users}: ${experience.users}`,
+                                            `${t.experience.domain}: ${experience.domain}`,
+                                        ]}
+                                    />
                                 </div>
 
                                 <p className="mt-4 text-sm leading-7 text-slate-300">{experience.mission}</p>
 
                                 <div className="mt-5">
                                     <p className="mb-3 text-sm font-medium text-slate-400">{t.experience.techStack}</p>
-                                    <div className="flex flex-wrap gap-2">
-                                        {experience.tech.map((item) => (
-                                            <span key={item} className="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">
-                        {item}
-                      </span>
-                                        ))}
-                                    </div>
+                                    <TechStackList items={experience.tech} />
                                 </div>
 
                                 <div className="mt-5">
@@ -71,9 +62,9 @@ export default function ExperienceSection({ t }) {
                                 </div>
                             </div>
                         </div>
-                    </article>
+                    </Card>
                 ))}
             </div>
-        </Section>
+        </SectionBlock>
     )
 }

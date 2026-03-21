@@ -1,0 +1,13 @@
+{
+  "fullName": "Belgacem Gmiden",
+  "title": "Full-stack Java / Angular Developer",
+  "stack": "Java / Spring Boot / Angular",
+  "availability": "Available for backend / full-stack opportunities",
+  "description": "I’m a full-stack developer with 10+ years of experience working with Java, Spring Boot, Angular, APIs, databases, and enterprise applications.",
+  "photo": "/profile.jpg",
+  "languages": ["Arabic", "French", "English"],
+  "hobbies": ["Chess", "Anime"],
+  "github": "https://github.com/Gmiden",
+  "linkedin": "https://www.linkedin.com/in/your-linkedin",
+  "email": "your-email@example.com"
+}

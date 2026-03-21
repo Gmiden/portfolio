@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Carpooling Backend",
+    "description": "Java / Spring Boot backend for a carpooling platform with REST APIs, business logic, and scalable backend structure.",
+    "tech": ["Java", "Spring Boot", "REST API", "PostgreSQL"],
+    "github": "https://github.com/Gmiden/carpooling-backend"
+  },
+  {
+    "title": "Carpooling Frontend",
+    "description": "Frontend application for a carpooling platform with a clean and responsive user experience.",
+    "tech": ["Angular", "TypeScript", "HTML", "CSS"],
+    "github": "https://github.com/Gmiden/covoiturage-front-end"
+  },
+  {
+    "title": "Java Practice",
+    "description": "Multi-module repository for algorithms, benchmarking, architecture experiments, and Java library playgrounds.",
+    "tech": ["Java", "Maven", "JUnit", "JMH"],
+    "github": "https://github.com/Gmiden/java-practice"
+  }
+]

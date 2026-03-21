@@ -1,0 +1,34 @@
+[
+  {
+    "client": "Client Name 1",
+    "logo": "/clients/client-1.png",
+    "role": "Senior Java / Angular Developer",
+    "mission": "Contributed to the design and development of a business-critical web platform, implementing backend services, frontend features, and integration flows in a multi-team environment.",
+    "period": "Jan 2023 - Present",
+    "type": "Hybrid",
+    "users": "10,000+ users",
+    "domain": "Public Sector",
+    "tech": ["Java", "Spring Boot", "Angular", "PostgreSQL", "Kafka"],
+    "achievements": [
+      "Designed and delivered business features across backend and frontend layers.",
+      "Collaborated with multiple teams to align APIs, data contracts, and release scope.",
+      "Improved maintainability through refactoring and reusable components."
+    ]
+  },
+  {
+    "client": "Client Name 2",
+    "logo": "/clients/client-2.png",
+    "role": "Full-stack Developer",
+    "mission": "Worked on feature delivery, maintenance, and performance improvements for an enterprise application used by internal and external users.",
+    "period": "Mar 2021 - Dec 2022",
+    "type": "Onsite",
+    "users": "2,000+ users",
+    "domain": "Transport",
+    "tech": ["Java", "Spring", "Angular", "Oracle", "REST APIs"],
+    "achievements": [
+      "Delivered functional enhancements for end-user workflows.",
+      "Participated in bug fixing, analysis, and quality improvement initiatives.",
+      "Supported production needs and iterative feature releases."
+    ]
+  }
+]

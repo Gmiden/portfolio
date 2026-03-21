@@ -1,30 +1,36 @@
-import Section from '../Section'
-import { articles } from '../../data/portfolioData'
+import SectionBlock from '../layout/SectionBlock'
+import SectionHeading from '../layout/SectionHeading'
+import Button from '../ui/Button'
+import Card from '../ui/Card'
 
-export default function ArticlesSection({ t }) {
+export default function ArticlesSection({ t, articles = [] }) {
     return (
-        <Section id="articles" title={t.articles.title} description={t.articles.description}>
-            <div className="grid gap-6">
+        <SectionBlock id="articles">
+            <SectionHeading title={t.articles.title} description={t.articles.description} />
+
+            <div className="mt-8 grid gap-6">
                 {articles.map((article) => (
-                    <article key={article.title} className="rounded-[1.5rem] border border-slate-800 bg-slate-900 p-6">
+                    <Card key={article.title} className="p-6">
                         <div className="flex flex-wrap items-center justify-between gap-4">
                             <div>
                                 <p className="text-sm font-medium text-slate-400">{t.articles.status}</p>
                                 <h4 className="mt-1 text-xl font-semibold">{article.title}</h4>
                             </div>
-                            <a
+
+                            <Button
                                 href={article.link}
                                 target="_blank"
                                 rel="noreferrer"
-                                className="rounded-2xl border border-slate-700 px-4 py-2 text-sm font-medium hover:bg-slate-800"
+                                variant="secondary"
                             >
                                 {t.articles.medium}
-                            </a>
+                            </Button>
                         </div>
+
                         <p className="mt-4 text-sm leading-7 text-slate-300">{article.description}</p>
-                    </article>
+                    </Card>
                 ))}
             </div>
-        </Section>
+        </SectionBlock>
     )
 }
