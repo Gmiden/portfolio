@@ -172,7 +172,7 @@ export const translations = {
             github: 'GitHub',
             linkedin: 'LinkedIn',
             email: 'M’écrire',
-            note: 'Remplacez le lien LinkedIn, l’adresse email et la photo par vos propres informations.',
+            note: 'N’hésitez pas à me contacter à tout moment.',
         },
     },
 
@@ -259,7 +259,7 @@ export const translations = {
             github: 'GitHub',
             linkedin: 'LinkedIn',
             email: 'راسلني',
-            note: 'استبدل رابط LinkedIn والبريد الإلكتروني والصورة ببياناتك الخاصة.',
+            note: 'يسعدني تواصلكم.',
         },
     },
 }
