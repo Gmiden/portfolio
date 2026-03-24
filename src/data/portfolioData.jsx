@@ -307,12 +307,27 @@ export const experiences = [
 ]
 
 export const certifications = [
+
     {
-        title: 'Oracle Certified Professional Java SE',
-        issuer: 'Oracle',
-        date: 'Planned in 2026',
-        status: 'planned in 2026',
-        credentialUrl: '#',
+        title: 'Hacker rank SQL basic certification',
+        issuer: 'Hacker rank',
+        date: '2026',
+        status: 'completed',
+        credentialUrl: 'https://www.hackerrank.com/certificates/iframe/083ae1a7b438',
+    },
+    {
+        title: 'Hacker rank Java basic certification',
+        issuer: 'Hacker rank',
+        date: '2026',
+        status: 'completed',
+        credentialUrl: 'https://www.hackerrank.com/certificates/iframe/244b7d6b1ae9',
+    },
+    {
+        title: 'Hacker rank problem solving certification',
+        issuer: 'Hacker rank',
+        date: '2026',
+        status: 'completed',
+        credentialUrl: 'https://www.hackerrank.com/certificates/iframe/f4833d5965d2',
     }
 ]
 export const profile = {
